@@ -1,0 +1,82 @@
+body{
+font-family:Arial, sans-serif;
+background:#f4f6f8;
+padding:40px;
+}
+
+form{
+background:white;
+padding:20px;
+max-width:400px;
+border-radius:8px;
+box-shadow:0 4px 10px rgba(0,0,0,0.1);
+}
+
+label{
+display:block;
+margin-top:15px;
+}
+
+input{
+width:100%;
+padding:10px;
+margin-top:5px;
+border:1px solid #ccc;
+border-radius:4px;
+}
+
+button{
+margin-top:20px;
+padding:10px;
+background:#0077ff;
+color:white;
+border:none;
+border-radius:5px;
+cursor:pointer;
+}
+
+button:hover{
+background:#005ad1;
+}
+
+/* error messages */
+
+.error-text{
+color:#c62828;
+font-size:14px;
+}
+
+/* invalid input highlight */
+
+.input-error{
+border:2px solid #c62828;
+}
+
+/* success confirmation box */
+
+.success-message{
+background:#e6ffed;
+color:#0a7a2f;
+padding:15px;
+border:1px solid #0a7a2f;
+border-radius:6px;
+margin-top:20px;
+}
+
+/* error confirmation box */
+
+.error-message{
+background:#ffe5e5;
+color:#b30000;
+padding:15px;
+border:1px solid #b30000;
+border-radius:6px;
+margin-top:20px;
+}
+/* result display box */
+
+.result-box{
+margin-top:20px;
+font-weight:bold;
+transition:all 0.3s ease;
+}
